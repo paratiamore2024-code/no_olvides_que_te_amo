@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta de Disculpas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="card" onclick="toggleCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="big-heart">💖</div>
+          <h2>👉 PRECIONAME 👈</h2>
+          <p>💌 UNA CARTA PARA MI NOVIA 💌</p>
+        </div>
+        <div class="card-back">
+          <div id="typed-text" class="typewriter-text"></div>
+          <div class="giant-heart">❤️</div>
+          <button class="forgive-button" onclick="perdonar()">¿Me perdonas?</button>
+          <form id="forgiveForm" action="gracias.html" method="POST" style="display: none;">
+            <input type="hidden" name="mensaje" value="Fuiste perdonado 💖">
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="hearts-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
